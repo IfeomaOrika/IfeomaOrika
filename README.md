@@ -14,7 +14,7 @@ The project explores a legal and operational question: UNCLOS Article 91 require
 ### [West African Port Intelligence](https://github.com/IfeomaOrika/west-african-port-intelligence)
 Compares West African ports using data on container throughput, efficiency, congestion, costs, infrastructure and landlocked-country trade corridors. Built with DuckDB and dbt, it feeds a dashboard and written report, with automated updates through GitHub Actions.
 
-[View Live Site](https://ifeomaorika.github.io/west-african-port-intelligence/)
+[View the live project](https://ifeomaorika.github.io/west-african-port-intelligence/)
 
 ### [Vessel Operations Desk](https://github.com/IfeomaOrika/vessel-operations-desk)
 A vessel monitoring application built with Python, Streamlit and SQLite. Tracks AIS activity across Nigeria, Rotterdam, the Singapore Strait and the English Channel.
