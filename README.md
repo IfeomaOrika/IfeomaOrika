@@ -14,6 +14,8 @@ The project explores a legal and operational question: UNCLOS Article 91 require
 ### [West African Port Intelligence](https://github.com/IfeomaOrika/west-african-port-intelligence)
 Compares West African ports using data on container throughput, efficiency, congestion, costs, infrastructure and landlocked-country trade corridors. Built with DuckDB and dbt, it feeds a dashboard and written report, with automated updates through GitHub Actions.
 
+[View Live Site](https://ifeomaorika.github.io/west-african-port-intelligence/)
+
 ### [Vessel Operations Desk](https://github.com/IfeomaOrika/vessel-operations-desk)
 A vessel monitoring application built with Python, Streamlit and SQLite. Tracks AIS activity across Nigeria, Rotterdam, the Singapore Strait and the English Channel.
 
@@ -32,8 +34,11 @@ A collection of two research tools:
 A collection of projects built around a fictional SaaS product, Plait, demonstrating how product activity, external company signals and sales processes can be connected.
 
 - **[What Sales Sees](https://github.com/IfeomaOrika/what-sales-sees):** Processes product usage data from PostHog, enriches company records with Python, and scores and routes accounts in HubSpot.
+  
 - **[Plait External Intent](https://github.com/IfeomaOrika/plait-external-intent):** Scores potential accounts using public signals such as job postings, technology usage and GitHub activity.
+  
 - **[Plait Revenue Warehouse](https://github.com/IfeomaOrika/plait-revenue-warehouse):** Uses PostgreSQL and dbt to combine account and product data, calculate scores and write results back to HubSpot.
+  
 - **[Plait Deal Execution](https://github.com/IfeomaOrika/plait-deal-execution):** Demonstrates a deal approval process with three discount tiers, n8n automation and PDF quote generation.
 
 *The product usage data is simulated. These projects demonstrate workflows, data structures and system design rather than actual sales or conversion results.*
